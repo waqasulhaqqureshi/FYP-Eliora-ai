@@ -28,6 +28,30 @@
       margin: 2rem 0;
     }
 
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+    }
+
+    figure {
+      margin: 0;
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: contain;
+      background: #000;
+      border-radius: 0.75rem;
+    }
+
+    figcaption {
+      margin-top: 0.5rem;
+      color: #d1d5db;
+    }
+
     video {
       display: block;
       width: 100%;
@@ -40,6 +64,28 @@
   <main>
     <h1>Eliora AI demos</h1>
     <p>Play the project walkthroughs below. Use the controls to start playback.</p>
+
+    <section>
+      <h2>General app highlights (9:16)</h2>
+      <div class="gallery">
+        <figure>
+          <img src="demo-gifs/01-model-compatibility.gif" alt="Model compatibility and device RAM check">
+          <figcaption>Model compatibility</figcaption>
+        </figure>
+        <figure>
+          <img src="demo-gifs/02-offline-chat.gif" alt="Chatting with the on-device assistant">
+          <figcaption>On-device chat</figcaption>
+        </figure>
+        <figure>
+          <img src="demo-gifs/03-chat-context.gif" alt="Assistant reply and chat context controls">
+          <figcaption>Chat context</figcaption>
+        </figure>
+        <figure>
+          <img src="demo-gifs/04-model-catalog.gif" alt="Browsing the on-device model catalog">
+          <figcaption>Model catalog</figcaption>
+        </figure>
+      </div>
+    </section>
 
     <section>
       <h2>General app demo</h2>

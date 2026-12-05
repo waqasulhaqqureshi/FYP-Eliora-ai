@@ -6,12 +6,7 @@ A Flutter assistant that runs small language models **on your phone**. Chat infe
 
 ## Project demos
 
-Watch both demos with in-page playback:
-
-- [Open the video demo player](https://waqasulhaqqureshi.github.io/FYP-Eliora-ai/)
-- [General app demo source (MP4)](demo.mp4)
-- [On-device AI demo source (MP4)](on-device-ai-demo.mp4)
-- [Original on-device AI demo (WebM)](on%20device%20ai.webm)
+[Watch the full demos and four 9:16 highlights](https://waqasulhaqqureshi.github.io/FYP-Eliora-ai/).
 
 ## The problem it fixes
 
@@ -89,6 +84,8 @@ cp android/app/google-services.json.example android/app/google-services.json
 ```
 
 Then `flutter run` (debug) or `flutter build apk --release`. Initialisation errors are caught, so the app still starts if Firebase is not configured, but the license listener will not work.
+
+To install a test build without building from source, download the APK from [Releases](https://github.com/waqasulhaqqureshi/FYP-Eliora-ai/releases/latest).
 
 Tips: start with SmolLM2 360M or Qwen 2.5 0.5B on a phone with 3 to 4 GB of RAM; a 7B model needs a flagship phone and will be slow elsewhere.
 
