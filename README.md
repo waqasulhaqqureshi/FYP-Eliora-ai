@@ -8,7 +8,7 @@ Built as a final-year project at Ghazi University (BS Information Technology, 20
 
 ## Demos
 
-Watch the [full General app and on-device AI videos](https://waqasulhaqqureshi.github.io/FYP-Eliora-ai/), or jump straight to the [General app demo](https://waqasulhaqqureshi.github.io/FYP-Eliora-ai/#general-app-demo) or [on-device AI demo](https://waqasulhaqqureshi.github.io/FYP-Eliora-ai/#on-device-ai-demo).
+👉 [Watch the full Eliora AI demo](https://waqasulhaqqureshi.github.io/FYP-Eliora-ai/)
 
 The four portrait GIF highlights are shown here:
 
