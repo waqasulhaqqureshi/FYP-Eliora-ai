@@ -6,10 +6,11 @@ A Flutter assistant that runs small language models **on your phone**. Chat infe
 
 ## Project demos
 
-Open a demo to play it in GitHub's video viewer:
+Watch both demos with in-page playback:
 
-- [General app demo (MP4)](demo.mp4)
-- [On-device AI demo (WebM)](on%20device%20ai.webm)
+- [Open the video demo player](https://waqasulhaqqureshi.github.io/FYP-Eliora-ai/)
+- [General app demo source (MP4)](demo.mp4)
+- [On-device AI demo source (WebM)](on%20device%20ai.webm)
 
 ## The problem it fixes
 
