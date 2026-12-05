@@ -6,8 +6,10 @@ A Flutter assistant that runs small language models **on your phone**. Chat infe
 
 ## Project demos
 
-- [General app demo](demo.mp4)
-- [On-device AI demo](on%20device%20ai.webm)
+Open a demo to play it in GitHub's video viewer:
+
+- [General app demo (MP4)](demo.mp4)
+- [On-device AI demo (WebM)](on%20device%20ai.webm)
 
 ## The problem it fixes
 
@@ -72,8 +74,8 @@ Be precise about this, because "private" is easy to over-claim:
 You need the Flutter SDK (Dart `^3.11.3`) and an Android device or emulator. This repository contains the Android project only (no iOS folder).
 
 ```bash
-git clone https://github.com/waqasulhaqqureshi/eliora-ai.git
-cd eliora-ai
+git clone https://github.com/waqasulhaqqureshi/FYP-Eliora-ai.git
+cd FYP-Eliora-ai
 flutter pub get
 ```
 
