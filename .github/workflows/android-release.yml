@@ -22,7 +22,7 @@ jobs:
 
       - name: Install Flutter
         run: |
-          git clone --depth 1 --branch stable https://github.com/flutter/flutter.git "$HOME/flutter"
+          git clone --depth 1 --branch 3.47.6 https://github.com/flutter/flutter.git "$HOME/flutter"
           echo "$HOME/flutter/bin" >> "$GITHUB_PATH"
           "$HOME/flutter/bin/flutter" --version
 
