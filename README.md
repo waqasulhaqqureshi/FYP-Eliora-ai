@@ -10,7 +10,8 @@ Watch both demos with in-page playback:
 
 - [Open the video demo player](https://waqasulhaqqureshi.github.io/FYP-Eliora-ai/)
 - [General app demo source (MP4)](demo.mp4)
-- [On-device AI demo source (WebM)](on%20device%20ai.webm)
+- [On-device AI demo source (MP4)](on-device-ai-demo.mp4)
+- [Original on-device AI demo (WebM)](on%20device%20ai.webm)
 
 ## The problem it fixes
 
