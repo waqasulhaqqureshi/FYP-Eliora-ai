@@ -96,6 +96,8 @@ lib/main.dart                       app, UI, model catalog, chat, license listen
 lib/firebase_options.dart.example   template for your own Firebase config
 android/                            Android host project
 assets/                             icons and splash images
+demo-gifs/                          four 9:16 app-demo highlights
+index.html                          GitHub Pages video and GIF demo page
 figures/                            diagrams used in this README (PNG and SVG)
 ```
 
